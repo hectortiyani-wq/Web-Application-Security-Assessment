@@ -20,6 +20,15 @@ The original assessment rated IDOR, LFI/path traversal, SSRF and XXE as High, an
 - [Vulnerability findings and business impact](assessment/Vulnerability-Findings.md)
 - [Remediation roadmap and retest objectives](assessment/Remediation-and-Retest.md)
 
+## Supporting analytical visuals
+
+![Severity distribution](analysis/Severity-Distribution.svg)
+
+- [Business impact and control matrix](analysis/Business-Impact-and-Control-Matrix.md) — risk, proposed controls and retest outcomes for all seven classes.
+- [Remediation roadmap visual](analysis/Remediation-Roadmap.svg) — prioritised implementation horizons and release objective.
+
+The visuals are newly created summaries of the assessment, not original screenshots or independently validated evidence.
+
 ## Core competencies
 
 OWASP-aligned assessment, manual request/response analysis, object-level authorisation review, vulnerability classification, business impact analysis and technical reporting.
